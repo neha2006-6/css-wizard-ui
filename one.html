@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(120deg,#93e46e,#ebe709);
+            animation: moveBg 5s infinite alternate;
+            height: 100vh;
+            width: 200vh;
+             justify-content: center;
+            display:flex;
+            align-items: center; 
+        }
+        .container{
+            border-radius: 15px;
+            background-color: rgba(204, 204, 26, 0.308);
+            box-shadow:0 20px 20px #414021;
+            padding: 50px;
+        }
+h2{
+     font-family: "Unna", serif;
+font-weight: 500;
+    font-style: normal;
+    font-size: 40px;
+}
+p{
+     font-family: "Unna", serif;
+font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+}
+.two::before{
+    content: "🍁";
+}   
+.two::after{
+    content:"🍁"
+}
+.three::after{
+    content:"🍂"
+}
+.four::after{
+content:"🔮"
+}   
+.four{
+    background-color: #93e46e;
+    padding: 4px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    cursor:pointer;
+    transition: 1s;
+}  
+.four:hover{
+    background-color: #a3a137;
+}
+
+input:focus{
+    border:  10px #3e9615;
+}
+input{
+  
+    background-color:#dae268 ;
+}
+
+
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="one">
+        <h2 class="two">Neha the CSS wizard</h2>
+        <p class="three">I turn boring website to magical wonders.</p>
+    <input type="text" placeholder="Enter your magic skill">
+    <br>
+    <br>
+    <button class="four">Cast Spell</button>
+        </div>
+    </div>
+</body>
+</html>
